@@ -32,7 +32,6 @@ export const skills = {
     { name: 'LLMs (Claude, Gemini, OpenAI)' },
     { name: 'Agentes de IA no WhatsApp' },
     { name: 'Transcrição e análise por IA' },
-    { name: 'ElevenLabs (voz por IA)' },
     { name: 'WhatsApp Cloud API' },
     { name: 'Baileys' },
     { name: 'Google Calendar e Meet API' },

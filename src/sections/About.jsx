@@ -73,9 +73,8 @@ export function About() {
               <strong className="text-ink font-medium">Supabase</strong>, com
               code review e deploy contínuo, e integro{" "}
               <strong className="text-ink font-medium">IA</strong> em fluxos
-              reais: agentes que atendem e agendam reuniões no WhatsApp,
-              transcrição e análise de calls, e áudios de voz gerados por IA
-              para prospecção.
+              reais: robôs que atendem e agendam reuniões no WhatsApp e
+              transcrição e análise das calls de venda.
             </p>
           </Motion.div>
 
