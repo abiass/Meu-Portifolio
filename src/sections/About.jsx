@@ -3,8 +3,8 @@ import { SectionHeader } from "../components/SectionHeader";
 
 const stats = [
   { value: "2+", label: "Anos de experiência" },
-  { value: "15+", label: "Projetos entregues" },
-  { value: "120+", label: "PRs mergeados em equipe em 2026" },
+  { value: "20+", label: "Projetos entregues" },
+  { value: "270+", label: "PRs mergeados em equipe em 2026" },
 ];
 
 const values = [
@@ -73,8 +73,9 @@ export function About() {
               <strong className="text-ink font-medium">Supabase</strong>, com
               code review e deploy contínuo, e integro{" "}
               <strong className="text-ink font-medium">IA</strong> em fluxos
-              reais: análise de reuniões, transcrição de áudio e robôs de
-              atendimento no WhatsApp.
+              reais: agentes que atendem e agendam reuniões no WhatsApp,
+              transcrição e análise de calls, e áudios de voz gerados por IA
+              para prospecção.
             </p>
           </Motion.div>
 
